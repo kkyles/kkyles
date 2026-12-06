@@ -1,3 +1,8 @@
 <p align="center">
-link
-picture
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=rzet10iunecv0h8dphj7fxtml&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false">
+  </a>
+</p>
+
+<p align="center">
+<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/ba32d7b3-efd5-4bb1-ac92-533225d5979b" />
