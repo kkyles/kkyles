@@ -5,7 +5,8 @@
 </p>
   
 <p align="center">
-<img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/ba32d7b3-efd5-4bb1-ac92-533225d5979b" />
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/b8a12a2f-838e-40ed-bfd8-3f6ac946c184" />
+
 
 <p align="center">
 links wip 
