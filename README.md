@@ -11,11 +11,10 @@
 
 
 <p align="center">
-links are a wip currently
+　Jessie　or　jess　⌣　16　(˶ ᵔ ̫ ᵔ ˶)　♡
   
 <p align="center">
-no i do not support viv don't pmo
-
+　⋆˙⟡　any pronouns except neos !!
 
 <p align="center">
-not very active on pt anymore
+　i do NOT support viv　(¬_¬")　hellaverse fandom iwc
