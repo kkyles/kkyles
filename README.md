@@ -5,14 +5,17 @@
 </p>
   
 <p align="center">
-<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/b8a12a2f-838e-40ed-bfd8-3f6ac946c184" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/cf82e217-334b-4c92-8795-069df585012b" />
+
+
 
 
 <p align="center">
-links wip 
+links are a wip currently
   
 <p align="center">
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/530c19d4-23e0-46dd-a1d0-1dc22282cc77" />
+no i do not support viv don't pmo
 
 
 <p align="center">
+not very active on pt anymore
