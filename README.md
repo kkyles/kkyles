@@ -1,5 +1,6 @@
-<br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=sugar%20cookies&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
-<br><p align="center"><img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/fc007992-fcfa-411e-b655-7812137bb288" />
+<br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=dinosaurs&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
+<br><p align="center"><img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/a993b264-be56-4065-88a7-4200fc844071" />
+
 
 <br><p align="center">[ata](https://cookies.atabook.org/)
 <br><p align="center">[strawpage](https://wonderfulthings.straw.page/)
