@@ -4,7 +4,7 @@
 
 <br><p align="center">[ata](https://cookies.atabook.org/)
 <br><p align="center">[strawpage](https://wonderfulthings.straw.page/)
-<br><p align="center">[carrd](https://gingersbakery.carrd.co/)
+<br><p align="center">[carrd](https://fossils.carrd.co/)
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
