@@ -8,16 +8,5 @@
 links wip
   
 <p align="center">
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/cf82e217-334b-4c92-8795-069df585012b" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/cf82e217-334b-4c92-8795-069df585012b" />
 
-
-
-
-<p align="center">
-　Jessie　or　jess　⌣　16　(˶ ᵔ ̫ ᵔ ˶)　♡
-  
-<p align="center">
-　⋆˙⟡　any pronouns except neos !!
-
-<p align="center">
-　i do NOT support viv　(¬_¬")　hellaverse fandom iwc
